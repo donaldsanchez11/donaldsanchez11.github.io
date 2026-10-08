@@ -3,7 +3,7 @@ layout: essay
 type: essay
 title: "Strap your boots! Time for Bootstrap!"
 # All dates must be YYYY-MM-DD format!
-date: 2026-09-09
+date: 2026-10-08
 published: true
 labels:
   - Reflections

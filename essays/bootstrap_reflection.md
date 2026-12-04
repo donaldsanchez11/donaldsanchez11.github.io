@@ -35,17 +35,14 @@ labels:
 
 ## Why bother to use something like Bootstrap 5?
 
-If you don't want to write a bunch of CSS code, Bootstrap 5 is useful. It provides ready-made styles and components, so you don't have to build everything from scratch.
-
-## What does one get in return for the investment of time and frustration?
-
-You have to spend some time learning Bootstrap classes, but in return, you can write fewer lines of CSS and keep your code cleaner. It can also make building websites faster once you understand how it works.
+If you don't want to write a bunch of CSS code, Bootstrap 5 is useful. It provides ready-made styles and components, so you don't have to build everything from scratch. You have to spend some time learning Bootstrap classes, but in return, you can write fewer lines of CSS and keep your code cleaner. It can also make building websites faster once you understand how it works.
 
 ## Why not just use raw HTML and CSS?
 
 If you want more control over your website and want to be more specific with your design, raw HTML and CSS might be better. Bootstrap is useful for saving time, but sometimes its default styles can get in the way.
 
-### HTML without Bootstrap 5
+**HTML without Bootstrap 5**<br>
+`index.html:`
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -71,7 +68,7 @@ If you want more control over your website and want to be more specific with you
 </body>
 </html>
 ```
-
+`style.css`
 ```css
 body {
   margin: 0;
@@ -105,8 +102,8 @@ body {
   cursor: pointer;
 }
 ```
-### HTML with Bootstrap 5
-
+**HTML with Bootstrap 5**<br>
+`index.html`
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -135,10 +132,10 @@ body {
 </body>
 </html>
 ```
-
+`style.css`
 ```css
 /*NOTHING*/
-``
+```
 ## Are there software engineering benefits of UI frameworks?
 
 We software engineers always argue about which system is better. "Python this, Python that," or "Java this, Java that." However, whatever floats your boat is what matters.

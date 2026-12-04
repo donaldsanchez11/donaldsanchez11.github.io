@@ -1,13 +1,15 @@
 ---
 layout: essay
 type: essay
-title: "From Curiosity to Software Engineering"
+title: "Don't Reinvent the Wheel: Design Patterns in Manoa Carpool"
 # All dates must be YYYY-MM-DD format!
-date: 2026-09-09
+date: 2026-12-03
 published: true
 labels:
   - Engineering
-  - Lore
+  - Reflection
+  - Design Patterns
+  - Final Project
 ---
 <img width="200px" src="../img/hmmcat.jpeg">
 

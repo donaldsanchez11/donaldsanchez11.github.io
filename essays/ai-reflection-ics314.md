@@ -228,10 +228,11 @@ Despite these challenges, I believe AI presents several opportunities for softwa
 Students could also compare their own implementations with AI-generated solutions and discuss the advantages and disadvantages of each approach. Instead of treating AI as an automatic source of correct answers, courses could teach students how to work with an imperfect development assistant.
 
 <p align="center">
-  <img src="{{ site.baseurl }}/img/kanade_slams_sofa.gif" width="400" style="max-width: 100%; height: auto;" alt="Kanade slamming a sofa">
+  <img src="/img/kanade_slams_sofa.gif" width="400" alt="Kanade slamming a sofa">
   <br>
   <em>When Chappy (ChatGPT) still hasn't fixed my code after the 53rd prompt.</em>
 </p>
+
 
 ## VI. Comparative Analysis
 
@@ -272,8 +273,3 @@ Ultimately, I believe that the future of software engineering should not be abou
 
 **AI is a tool to use, not to abuse. We should control the tool, not allow the tool to control us.**
 
-<p align="center">
-  <img src="/img/kanade_slams_sofa.gif" width="400" alt="Kanade slamming a sofa">
-  <br>
-  <em>When Chappy (ChatGPT) still hasn't fixed my code after the 53rd prompt.</em>
-</p>

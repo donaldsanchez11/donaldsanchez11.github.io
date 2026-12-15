@@ -2,26 +2,31 @@
 layout: essay
 type: essay
 title: "AI in Software Engineering: A Tool to Use, Not to Abuse"
-# All dates must be YYYY-MM-DD format!
 date: 2026-12-15
 published: true
 labels:
   - Reflections
   - AI
   - Software Engineering
+  - Quality Assurance
 ---
-
-# AI in Software Engineering: A Tool to Use, Not to Abuse
 
 ## I. Introduction
 
-Artificial intelligence has become a major part of education, especially in computer science and software engineering. It has changed how students learn, solve problems, write code, and develop applications. However, I believe that AI will never completely replace us humans, or as I jokingly call us, "fleshy bones." AI can generate solutions, but humans are still responsible for the ideas, decisions, creativity, and consequences behind those solutions.
+A semester of software engineering taught me that generating code and developing software are two different things. AI can write a function in seconds, but getting that function to work inside an actual application is another story. I believe AI will never completely replace us humans, or as I jokingly call us, "fleshy bones." We are still responsible for the ideas, decisions, creativity, and quality of the software we build.
 
 Throughout ICS 314, I primarily used ChatGPT to assist me with programming, brainstorming, debugging, documentation, and project management.
 
 My personal philosophy is simple: **AI is a tool to use, not to abuse.** I generally follow what I call the 70/30 model, where 70% of the ideas and decisions come from me, while the remaining 30% comes from AI assistance. This is not an exact measurement but rather a guideline for how I approach development.
 
-My ideas usually come first. I try to implement them, perform a trial run, and then consult AI when I encounter difficulties. If I have no ideas at all, I use AI as a brainstorming partner. However, I still make the final decision.
+My usual development workflow looks like this:
+
+1. **Design:** Come up with an idea and define what the feature should do.
+2. **Experiment:** Attempt an implementation and run an initial test.
+3. **Consult:** Ask AI for help when I get stuck, or brainstorm with it when I lack ideas.
+4. **Verify:** Review the code, test the result, and repeat if necessary.
+
+The final decision is still mine. The 70/30 model is about ownership of ideas, not the percentage of lines of code written by each side.
 
 ## II. Personal Experience with AI
 
@@ -45,7 +50,14 @@ AI is useful when I encounter unfamiliar syntax or cannot understand why a solut
 
 ### 3. Quizzes
 
-For timed quizzes, I prefer using my existing knowledge and previously prepared notes rather than immediately relying on AI. My personal ranking of resources based on speed is muscle memory, collaboration when permitted, memory, notes, search engines, and finally generative AI.
+For timed quizzes, I prefer using my existing knowledge and previously prepared notes rather than immediately relying on AI. My personal ranking of resources based on speed is:
+
+1. Muscle memory
+2. Collaboration, when permitted
+3. Memory
+4. Notes
+5. Search engines
+6. Generative AI
 
 A representative prompt would be:
 
@@ -65,11 +77,13 @@ Even this reflection essay is an example of my approach to AI. I provided my per
 
 ### 5. Final project
 
-The final project, Manoa Carpool, was probably the most significant example of my AI usage in ICS 314. I used AI to assist with feature planning, coding, debugging, deployment, database configuration, and GitHub issue management.
+The final project, [Manoa Carpool](https://github.com/manoa-carpool/manoa-carpool), was probably the most significant example of my AI usage in ICS 314. I used AI to assist with feature planning, coding, debugging, deployment, database configuration, and GitHub issue management.
 
 I was responsible for working on our Vercel deployment. During development, I encountered an error where PrismaClient was not recognized during the production build. I provided AI with the following error:
 
-> Module '"@prisma/client"' has no exported member 'PrismaClient'.
+```text
+Module '"@prisma/client"' has no exported member 'PrismaClient'.
+```
 
 AI helped me investigate possible problems with Prisma Client generation and the deployment configuration.
 
@@ -155,7 +169,7 @@ I provided AI with our decisions and asked it to organize them into a readable M
 
 This helped turn scattered discussions into organized documentation that could be shared with team members. AI can organize large amounts of information quickly. However, it can also accidentally change the meaning of a requirement or present an undecided feature as a confirmed decision. For this reason, I still need to review the documentation before sharing it.
 
-### 13. Quality assurance e.g. “What's wrong with this code” or “Fix the ESLint errors”
+### 13. Quality assurance (QA)
 
 Quality assurance was one of the areas where I experienced both the benefits and weaknesses of AI. A memorable example was a unit testing homework assignment. AI did not get the solution right on its first attempt, and multiple prompts and repeated testing were necessary.
 
@@ -213,15 +227,26 @@ Despite these challenges, I believe AI presents several opportunities for softwa
 
 Students could also compare their own implementations with AI-generated solutions and discuss the advantages and disadvantages of each approach. Instead of treating AI as an automatic source of correct answers, courses could teach students how to work with an imperfect development assistant.
 
+<p align="center">
+  <img src="{{ site.baseurl }}/img/kanade_slams_sofa.gif" width="400" style="max-width: 100%; height: auto;" alt="Kanade slamming a sofa">
+  <br>
+  <em>When Chappy (ChatGPT) still hasn't fixed my code after the 53rd prompt.</em>
+</p>
+
 ## VI. Comparative Analysis
 
-Traditional teaching methods and AI-enhanced learning both have advantages. Traditional methods, such as lectures, tutorials, documentation, and independent practice, help students develop fundamental knowledge. Repeated practice also improves memory and allows students to solve familiar problems more efficiently.
+Traditional teaching and AI-enhanced learning serve different purposes. Based on my experience, neither is a complete replacement for the other.
 
-AI-enhanced learning provides immediate feedback, personalized explanations, and assistance with unfamiliar problems. It also allows students to experiment with more complex applications. However, convenience does not always lead to better learning.
+| Aspect | Traditional learning | AI-enhanced learning |
+| --- | --- | --- |
+| Engagement | Structured exercises and interaction with classmates | Immediate feedback and follow-up questions |
+| Knowledge retention | Repeated practice builds memory and independence | Useful explanations, but easy to rely on too much |
+| Practical skills | Builds fundamentals through independent work | Helps explore unfamiliar tools and larger projects |
+| Debugging | Develops patience and systematic problem-solving | Suggests possible causes quickly, but can be wrong |
 
-For example, during a timed programming quiz, remembering a solution from previous practice can be faster than asking AI to generate one. On the other hand, when investigating an unfamiliar deployment error, AI can help narrow down possible causes.
+During a timed programming quiz, remembering a solution from previous practice can be faster than asking AI to generate one. On the other hand, when investigating an unfamiliar deployment error, AI can help narrow down possible causes.
 
-Traditional learning is particularly valuable for developing knowledge retention, while AI is useful for exploration, troubleshooting, and practical application. I believe the most effective approach is to combine both methods. Students should develop their fundamental skills through traditional learning and use AI to support those skills rather than replace them.
+I believe the most effective approach combines both methods. Students should develop their fundamental skills through traditional learning and use AI to support those skills rather than replace them.
 
 ## VII. Future Considerations
 
@@ -246,9 +271,3 @@ ICS 314 has also helped me discover that software development is something I gen
 Ultimately, I believe that the future of software engineering should not be about humans competing against AI. It should be about humans learning how to use AI effectively while maintaining their creativity, independence, and responsibility.
 
 **AI is a tool to use, not to abuse. We should control the tool, not allow the tool to control us.**
-
-<p align="center">
-  <img src="/img/kanade_slams_sofa.gif" width="400" alt="Kanade slamming a sofa">
-  <br>
-  <em>When Chappy (ChatGPT) still hasn't fixed my code after the 53rd prompt.</em>
-</p>

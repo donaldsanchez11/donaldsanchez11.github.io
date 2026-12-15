@@ -1,3 +1,16 @@
+---
+layout: essay
+type: essay
+title: "AI in Software Engineering: A Tool to Use, Not to Abuse"
+# All dates must be YYYY-MM-DD format!
+date: 2026-12-15
+published: true
+labels:
+  - Reflections
+  - AI
+  - Software Engineering
+---
+
 # AI in Software Engineering: A Tool to Use, Not to Abuse
 
 ## I. Introduction

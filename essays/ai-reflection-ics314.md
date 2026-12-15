@@ -271,3 +271,9 @@ ICS 314 has also helped me discover that software development is something I gen
 Ultimately, I believe that the future of software engineering should not be about humans competing against AI. It should be about humans learning how to use AI effectively while maintaining their creativity, independence, and responsibility.
 
 **AI is a tool to use, not to abuse. We should control the tool, not allow the tool to control us.**
+
+<p align="center">
+  <img src="/img/kanade_slams_sofa.gif" width="400" alt="Kanade slamming a sofa">
+  <br>
+  <em>When Chappy (ChatGPT) still hasn't fixed my code after the 53rd prompt.</em>
+</p>

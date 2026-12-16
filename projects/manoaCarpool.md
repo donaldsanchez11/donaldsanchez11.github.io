@@ -13,6 +13,10 @@ labels:
 summary: "A ride-sharing web application designed to help the UH Manoa community find and offer carpools."
 ---
 
+<img class="img-fluid" src="../img/m3-home.png">
+
+
+
 Manoa Carpool is a team software engineering project developed for ICS 314 at the University of Hawaii at Manoa during Fall 2026. Our goal was to create a ride-sharing platform that helps members of the UH Manoa community find rides, offer available seats, and reduce commuting difficulties.
 
 ## The Problem

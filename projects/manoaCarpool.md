@@ -2,7 +2,7 @@
 layout: project
 type: project
 title: "Manoa Carpool"
-date: 2026-12-16
+date: 2026
 published: true
 labels:
   - Software Engineering

@@ -2,6 +2,7 @@
 layout: project
 type: project
 title: "Manoa Carpool"
+image: img/tictactoe-square.png
 date: 2026
 published: true
 labels:

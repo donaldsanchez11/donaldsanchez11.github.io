@@ -4,7 +4,7 @@ type: project
 image: img/jamba-square.png
 title: "Jamba Juice Typescript"
 date: 2026
-published: true
+published: false
 labels:
   - Typescript
   - Object-Oriented Programming
